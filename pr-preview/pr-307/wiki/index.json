@@ -7,11 +7,6 @@
       "markers": 132
     },
     {
-      "title": "Map:GTA VI: SCOOP Containers",
-      "path": "maps/scoop.json",
-      "markers": 419
-    },
-    {
       "title": "Map:GTA VI: Underwater Discoveries",
       "path": "maps/underwater.json",
       "markers": 33
@@ -77,11 +72,6 @@
       "markers": 1154
     },
     {
-      "title": "Map:GTA VI: Doubloons",
-      "path": "maps/doubloon.json",
-      "markers": 90
-    },
-    {
       "title": "Map:GTA VI: Luxury Watches",
       "path": "maps/watch.json",
       "markers": 45
@@ -132,11 +122,6 @@
       "markers": 110
     },
     {
-      "title": "Map:GTA VI: Safes",
-      "path": "maps/safe.json",
-      "markers": 341
-    },
-    {
       "title": "Map:GTA VI: Towable ATMs",
       "path": "maps/towatm.json",
       "markers": 121
@@ -183,84 +168,68 @@
       "path": "articles/6.wiki"
     },
     {
-      "title": "SCOOP Containers",
+      "title": "Luxury Watches",
       "path": "articles/7.wiki"
     },
     {
-      "title": "Luxury Watches",
+      "title": "1010 Murals",
       "path": "articles/8.wiki"
     },
     {
-      "title": "1010 Murals",
+      "title": "Ahol Street Art",
       "path": "articles/9.wiki"
     },
     {
-      "title": "Ahol Street Art",
+      "title": "Magazine Tattoos",
       "path": "articles/10.wiki"
     },
     {
-      "title": "Magazine Tattoos",
+      "title": "Fences",
       "path": "articles/11.wiki"
     },
     {
-      "title": "Fences",
+      "title": "Safehouses in GTA VI",
       "path": "articles/12.wiki"
     },
     {
-      "title": "Safehouses in GTA VI",
+      "title": "Fishing",
       "path": "articles/13.wiki"
     },
     {
-      "title": "Fishing",
+      "title": "Barbers in GTA VI",
       "path": "articles/14.wiki"
     },
     {
-      "title": "Barbers in GTA VI",
+      "title": "Secrets and Easter Eggs in GTA VI",
       "path": "articles/15.wiki"
     },
     {
-      "title": "Secrets and Easter Eggs in GTA VI",
+      "title": "Shooting Ranges in GTA VI",
       "path": "articles/16.wiki"
     },
     {
-      "title": "Shooting Ranges in GTA VI",
+      "title": "Standard Issue Weapons",
       "path": "articles/17.wiki"
     },
     {
-      "title": "Standard Issue Weapons",
+      "title": "Yellow Loot Boxes",
       "path": "articles/18.wiki"
     },
     {
-      "title": "Yellow Loot Boxes",
+      "title": "Towable ATMs",
       "path": "articles/19.wiki"
     },
     {
-      "title": "Safes in GTA VI",
+      "title": "Messages in a Bottle",
       "path": "articles/20.wiki"
     },
     {
-      "title": "Towable ATMs",
+      "title": "Take Out Kitty Litter",
       "path": "articles/21.wiki"
     },
     {
-      "title": "Doubloons",
-      "path": "articles/22.wiki"
-    },
-    {
-      "title": "Treasures in GTA VI",
-      "path": "articles/23.wiki"
-    },
-    {
-      "title": "Messages in a Bottle",
-      "path": "articles/24.wiki"
-    },
-    {
-      "title": "Take Out Kitty Litter",
-      "path": "articles/25.wiki"
-    },
-    {
       "title": "Standout Vehicles",
-      "path": "articles/26.wiki"
+      "path": "articles/22.wiki"
     }
   ]
 }
