@@ -6,21 +6,21 @@
     23.241346
   ],
   "zoom": 4,
-  "sprite": "https://gta6.fbritoferreira.com/mobile/sprite",
+  "sprite": "https://matteomora.github.io/gta6-leonida-map/mobile/sprite",
   "sources": {
     "base": {
       "type": "raster",
-      "url": "pmtiles://https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-night.pmtiles",
+      "url": "pmtiles://https://github.com/MatteoMora/gta6-leonida-map/releases/download/tiles/leonida-night.pmtiles",
       "tileSize": 512,
-      "attribution": "<a href=\"https://github.com/fbritoferreira/gta6\">Open GTA 6 Map</a> (CC BY 4.0)"
+      "attribution": "<a href=\"https://github.com/MatteoMora/gta6-leonida-map\">Open GTA 6 Map</a> (CC BY 4.0)"
     },
     "districts": {
       "type": "geojson",
-      "data": "https://gta6.fbritoferreira.com/mobile/geojson/districts.geojson"
+      "data": "https://matteomora.github.io/gta6-leonida-map/mobile/geojson/districts.geojson"
     },
     "locations": {
       "type": "geojson",
-      "data": "https://gta6.fbritoferreira.com/mobile/geojson/all.geojson"
+      "data": "https://matteomora.github.io/gta6-leonida-map/mobile/geojson/all.geojson"
     }
   },
   "layers": [

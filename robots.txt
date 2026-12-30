@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gta6.fbritoferreira.com/sitemap.xml
+Sitemap: https://matteomora.github.io/gta6-leonida-map/sitemap.xml
