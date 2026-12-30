@@ -241,7 +241,9 @@ export function Palette(props: {
 
   // Keeps the active row in sight as the arrows move it. An effect, because setActive is batched:
   // active() read straight after it is still the old row.
-  createEffect(active, (i) => document.getElementById(rowId(i))?.scrollIntoView({ block: "nearest" }));
+  createEffect(active, (i) => {
+    document.getElementById(rowId(i))?.scrollIntoView({ block: "nearest" });
+  });
 
   return (
     <dialog
