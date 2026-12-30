@@ -3,6 +3,7 @@ import { BASE, useApp } from "../state";
 import type { Item } from "../data";
 import { normalize } from "../search";
 import { copy } from "../copy";
+import { pullProgress, pushProgress, setSyncCode, syncCode } from "../sync";
 import { t } from "../i18n";
 import type { Key } from "../i18n/en";
 import { searchGroups, type Option } from "./Search";
@@ -77,6 +78,44 @@ export function Palette(props: {
 
   const actions = (): Row[] => [
     { ...copyRow("share-progress", t("shareProgress"), app.progressLink, t("shareProgressTitle")), glyph: "↗" },
+    {
+      id: "sync-push",
+      glyph: "☁",
+      label: t("syncPush"),
+      stay: true,
+      run: (el) => {
+        const progress = new URL(app.progressLink()).searchParams.get("progress") ?? "";
+        void pushProgress(progress).then((ok) => {
+          const prev = el.textContent;
+          el.textContent = t(ok ? "syncPushOk" : "syncPushFail");
+          setTimeout(() => {
+            el.textContent = prev;
+          }, 1500);
+        });
+      },
+    },
+    {
+      id: "sync-pull",
+      glyph: "☁",
+      label: t("syncPull"),
+      run: () => {
+        void pullProgress().then((progress) => {
+          if (progress) location.href = `${BASE}?progress=${encodeURIComponent(progress)}`;
+          else alert(t("syncPullFail"));
+        });
+      },
+    },
+    copyRow("sync-code", t("syncCode"), () => syncCode()),
+    {
+      id: "sync-set-code",
+      glyph: "☁",
+      label: t("syncSetCode"),
+      stay: true,
+      run: () => {
+        const code = prompt(t("syncSetCodePrompt"))?.trim();
+        if (code) setSyncCode(code);
+      },
+    },
     {
       id: "hide-found",
       glyph: "◐",
