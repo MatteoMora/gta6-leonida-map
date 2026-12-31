@@ -4,6 +4,7 @@ import { BASE, useApp } from "../state";
 import { Sponsor } from "./Sponsor";
 import { For } from "solid-js";
 import { lang, LANGS, setLang, t, type Lang } from "../i18n";
+import { pullProgress, pushProgress, setSyncCode, syncCode } from "../sync";
 
 /** The panel's foot: only the sponsor link stays in sight; the rest lives in the ⋯ menu. */
 export function PanelFooter() {
@@ -32,6 +33,48 @@ export function MoreMenu() {
       </button>
       <button class="btn" type="button" onClick={(e) => void copy(app.viewLink(), e.currentTarget)}>
         {t("copyLink")}
+      </button>
+      <button
+        class="btn"
+        type="button"
+        onClick={(e) => {
+          const el = e.currentTarget;
+          const progress = new URL(app.progressLink()).searchParams.get("progress") ?? "";
+          const prev = el.textContent;
+          void pushProgress(progress).then((ok) => {
+            el.textContent = t(ok ? "syncPushOk" : "syncPushFail");
+            setTimeout(() => {
+              el.textContent = prev;
+            }, 1500);
+          });
+        }}
+      >
+        {t("syncPush")}
+      </button>
+      <button
+        class="btn"
+        type="button"
+        onClick={() => {
+          void pullProgress().then((progress) => {
+            if (progress) location.href = `${BASE}?progress=${encodeURIComponent(progress)}`;
+            else alert(t("syncPullFail"));
+          });
+        }}
+      >
+        {t("syncPull")}
+      </button>
+      <button class="btn" type="button" onClick={(e) => void copy(syncCode(), e.currentTarget)}>
+        {t("syncCode")}
+      </button>
+      <button
+        class="btn"
+        type="button"
+        onClick={() => {
+          const code = prompt(t("syncSetCodePrompt"))?.trim();
+          if (code) setSyncCode(code);
+        }}
+      >
+        {t("syncSetCode")}
       </button>
       <select
         class="lang"
