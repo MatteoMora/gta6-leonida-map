@@ -1,6 +1,6 @@
 /**
  * Writes a static page per location for search engines: dist/l/<id>/index.html, and the same in every
- * other language under its prefix (dist/pt-pt/l/<id>/, page-lang.ts), plus the sitemaps and robots.txt. Plain HTML and CSS, no JavaScript, each with "Open on the map" linking to /?id=<id>.
+ * other language under its prefix (dist/it/l/<id>/, page-lang.ts), plus the sitemaps and robots.txt. Plain HTML and CSS, no JavaScript, each with "Open on the map" linking to /?id=<id>.
  * Also the site's 404.html (the one page with a line of script, to forward a missing /l/<id>/).
  *
  * Only locations worth a page get one: those with a description or screenshot, and places matched to

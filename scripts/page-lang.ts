@@ -1,7 +1,7 @@
 /**
  * The language a static page is written in (export-pages.ts, export-hubs.ts). English pages stay at
  * the site root, where their URLs are already linked and indexed; every other language has the same
- * pages under a prefix: /pt-pt/c/meteorites/, /ar/l/<id>/. Slugs stay English in every language, so
+ * pages under a prefix: /it/c/meteorites/, /it/l/<id>/. Slugs stay English in every language, so
  * one location or category has the same path everywhere and the pages can point at each other.
  */
 import { PREFIX } from "../src/pagePrefix.ts";
@@ -18,7 +18,7 @@ const HREFLANG: Record<Lang, string> = {
 
 export type PageLang = {
   lang: Lang;
-  /** "pt-pt/", or "" for English. */
+  /** "it/", or "" for English. */
   prefix: string;
   dir: "ltr" | "rtl";
   t: (key: Key, vars?: Record<string, string | number>) => string;
