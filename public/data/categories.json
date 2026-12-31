@@ -459,6 +459,15 @@
       "icon": "🏢",
       "group": "Places",
       "pinnable": false
+    },
+    {
+      "key": "legendary-animal",
+      "name": "Legendary animals",
+      "colour": "#c9a227",
+      "icon": "🐾",
+      "group": "Activities",
+      "pinnable": true,
+      "completion": true
     }
   ]
 }
