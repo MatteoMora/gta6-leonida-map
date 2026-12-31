@@ -11,17 +11,9 @@ import type { Key } from "../src/i18n/en.ts";
 
 export { PREFIX };
 
-/** hreflang values: European Portuguese is pt-PT there, where the app's own tag is plain pt. */
 const HREFLANG: Record<Lang, string> = {
   en: "en",
-  ru: "ru",
-  fr: "fr",
-  de: "de",
-  es: "es",
-  pt: "pt-PT",
-  "pt-BR": "pt-BR",
-  pl: "pl",
-  ar: "ar",
+  it: "it",
 };
 
 export type PageLang = {
@@ -37,18 +29,18 @@ export type PageLang = {
 export const pageLang = (lang: Lang, l10n: L10n = {}): PageLang => ({
   lang,
   prefix: PREFIX[lang],
-  dir: dirOf(lang),
+  dir: dirOf(),
   t: (key, vars) => translate(key, vars, lang),
   l10n,
 });
 
 export const ENGLISH = pageLang("en");
 
-/** A category name in the middle of a sentence. English pages have always lowercased it whole; German
- * nouns keep their capital; elsewhere only the first letter drops, so "WAiNK" in a name survives. */
+/** A category name in the middle of a sentence. English pages have always lowercased it whole;
+ * elsewhere only the first letter drops, so "WAiNK" in a name survives. */
 export function inSentence(p: PageLang, name: string) {
   if (p.lang === "en") return name.toLowerCase();
-  if (p.lang === "de" || /^.[A-Z]/.test(name)) return name;
+  if (/^.[A-Z]/.test(name)) return name;
   return name.charAt(0).toLowerCase() + name.slice(1);
 }
 

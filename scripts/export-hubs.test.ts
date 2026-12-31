@@ -53,22 +53,22 @@ describe("list pages", () => {
 });
 
 describe("list pages in another language", () => {
-  const pl = pageLang("pl", { kinds: { meteorite: "Meteoryty" }, groups: { Collectibles: "Znajdźki" } });
-  const hubs = new Map(buildHubs(items, kinds, ["Collectibles", "Places"], site, pl));
+  const itLang = pageLang("it", { kinds: { meteorite: "Meteoriti" }, groups: { Collectibles: "Collezionabili" } });
+  const hubs = new Map(buildHubs(items, kinds, ["Collectibles", "Places"], site, itLang));
 
   it("keeps the English paths, under the language's prefix in links and the canonical URL", () => {
     expect([...hubs.keys()]).toContain("c/meteorites/");
     const html = hubs.get("c/meteorites/")!;
-    expect(html).toContain(`<link rel="canonical" href="${site}/pl/c/meteorites/">`);
-    expect(html).toContain('<a href="../../../pl/l/meteorite-001/">');
-    expect(html).toContain('<a href="../../../?lang=pl&id=meteorite-002">');
-    expect(html).toContain("<h1>GTA 6: Meteoryty</h1>");
-    expect(html).toContain('<a href="../../../?lang=pl">Open GTA 6 Map</a>');
+    expect(html).toContain(`<link rel="canonical" href="${site}/it/c/meteorites/">`);
+    expect(html).toContain('<a href="../../../it/l/meteorite-001/">');
+    expect(html).toContain('<a href="../../../?lang=it&id=meteorite-002">');
+    expect(html).toContain("<h1>GTA 6 Meteoriti</h1>");
+    expect(html).toContain('<a href="../../../?lang=it">Open GTA 6 Map</a>');
   });
 
   it("names groups and categories in the language on the browse page", () => {
     const html = hubs.get("browse/")!;
-    expect(html).toContain("<h2>Znajdźki</h2>");
-    expect(html).toContain('<a href="../c/meteorites/"><bdi>Meteoryty</bdi></a>');
+    expect(html).toContain("<h2>Collezionabili</h2>");
+    expect(html).toContain('<a href="../c/meteorites/"><bdi>Meteoriti</bdi></a>');
   });
 });

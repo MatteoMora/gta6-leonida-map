@@ -152,8 +152,8 @@ describe("buildNotFound", () => {
       return to;
     };
     expect(go("/gta6/l/meteorite-001/")).toBe(`${site}/?id=meteorite-001`);
-    expect(go("/gta6/pt-br/l/meteorite-001/")).toBe(`${site}/?lang=pt-BR&id=meteorite-001`);
-    expect(go("/gta6/ar/l/meteorite-001")).toBe(`${site}/?lang=ar&id=meteorite-001`);
+    expect(go("/gta6/it/l/meteorite-001/")).toBe(`${site}/?lang=it&id=meteorite-001`);
+    expect(go("/gta6/it/l/meteorite-001")).toBe(`${site}/?lang=it&id=meteorite-001`);
     expect(go("/gta6/c/nothing/")).toBe("");
   });
 });
@@ -165,39 +165,39 @@ it("numbers the title when other pages share the name and district", () => {
 
 describe("pages in other languages", () => {
   const l10n: L10n = {
-    kinds: { card: "Cartões colecionáveis" },
-    types: { "Los Santos Panic card": "Cartão Los Santos Panic" },
-    names: { "Los Santos Panic card: Marquise Bernard": "Cartão Los Santos Panic: Marquise Bernard" },
-    items: { "hidden-package-001": { d: "Num barril na <loja> do Kenton", h: sourceHash(card.description!) } },
+    kinds: { card: "Carte collezionabili" },
+    types: { "Los Santos Panic card": "Carta Los Santos Panic" },
+    names: { "Los Santos Panic card: Marquise Bernard": "Carta Los Santos Panic: Marquise Bernard" },
+    items: { "hidden-package-001": { d: "In un barile nel <negozio> di Kenton", h: sourceHash(card.description!) } },
   };
-  const pt = pageLang("pt", l10n);
-  const html = buildPage(card, kind, "Key Lento", [], site, undefined, undefined, pt);
+  const itLang = pageLang("it", l10n);
+  const html = buildPage(card, kind, "Key Lento", [], site, undefined, undefined, itLang);
 
   it("lives under the language's prefix, with links one level further up", () => {
-    expect(html).toContain('<html lang="pt" dir="ltr">');
-    expect(html).toContain(`<link rel="canonical" href="${site}/pt-pt/l/hidden-package-001/">`);
-    expect(html).toContain('href="../../../?lang=pt&id=hidden-package-001"');
+    expect(html).toContain('<html lang="it" dir="ltr">');
+    expect(html).toContain(`<link rel="canonical" href="${site}/it/l/hidden-package-001/">`);
+    expect(html).toContain('href="../../../?lang=it&id=hidden-package-001"');
     expect(html).toContain('<img src="../../../screenshots/hidden-package-001.webp"');
     // The map has no prefix: its breadcrumb opens it in the language instead.
-    expect(html).toContain('<p class="crumb"><a href="../../../?lang=pt">Open GTA 6 Map</a>');
+    expect(html).toContain('<p class="crumb"><a href="../../../?lang=it">Open GTA 6 Map</a>');
   });
 
   it("shows the translated name with the original under it, and the translated description", () => {
-    expect(html).toContain("<h1><bdi>Cartão Los Santos Panic: Marquise Bernard</bdi></h1>");
+    expect(html).toContain("<h1><bdi>Carta Los Santos Panic: Marquise Bernard</bdi></h1>");
     expect(html).toContain('<p class="orig" lang="en" dir="ltr">Los Santos Panic card: Marquise Bernard</p>');
-    expect(html).toContain("Num barril na &lt;loja&gt; do Kenton");
-    expect(html).toContain("<dt>Categoria</dt><dd><bdi>Cartões colecionáveis</bdi></dd>");
+    expect(html).toContain("In un barile nel &lt;negozio&gt; di Kenton");
+    expect(html).toContain("<dt>Categoria</dt><dd><bdi>Carte collezionabili</bdi></dd>");
   });
 
   it("points search engines and readers at every language", () => {
-    expect(html).toContain(`<link rel="alternate" hreflang="pt-PT" href="${site}/pt-pt/l/hidden-package-001/">`);
+    expect(html).toContain(`<link rel="alternate" hreflang="it" href="${site}/it/l/hidden-package-001/">`);
     expect(html).toContain(`<link rel="alternate" hreflang="x-default" href="${site}/l/hidden-package-001/">`);
-    expect(html).toContain('<a href="../../../ar/l/hidden-package-001/" hreflang="ar" lang="ar">العربية</a>');
+    expect(html).toContain('<a href="../../../l/hidden-package-001/" hreflang="en" lang="en">English</a>');
   });
 
-  it("reads right to left in Arabic", () => {
-    expect(buildPage(card, kind, "Key Lento", [], site, undefined, undefined, pageLang("ar"))).toContain(
-      '<html lang="ar" dir="rtl">',
+  it("reads left to right, the only direction a supported language uses", () => {
+    expect(buildPage(card, kind, "Key Lento", [], site, undefined, undefined, pageLang("it"))).toContain(
+      '<html lang="it" dir="ltr">',
     );
   });
 

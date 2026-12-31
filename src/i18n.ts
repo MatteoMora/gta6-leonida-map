@@ -2,28 +2,14 @@
 // then the browser's languages, then English. Switching reloads the page, so nothing has to follow a
 // language change at runtime (the map builds its popups as plain HTML).
 import { en, type Dict, type Key } from "./i18n/en.ts";
-import { ru } from "./i18n/ru.ts";
-import { fr } from "./i18n/fr.ts";
-import { de } from "./i18n/de.ts";
-import { es } from "./i18n/es.ts";
-import { pt } from "./i18n/pt.ts";
-import { ptBR } from "./i18n/pt-BR.ts";
-import { pl } from "./i18n/pl.ts";
-import { ar } from "./i18n/ar.ts";
+import { it } from "./i18n/it.ts";
 
 export const LANGS = {
   en: "English",
-  ru: "Русский",
-  fr: "Français",
-  de: "Deutsch",
-  es: "Español",
-  pt: "Português (Portugal)",
-  "pt-BR": "Português (Brasil)",
-  pl: "Polski",
-  ar: "العربية",
+  it: "Italiano",
 } as const;
 export type Lang = keyof typeof LANGS;
-const DICTS: Record<Lang, Dict> = { en, ru, fr, de, es, pt, "pt-BR": ptBR, pl, ar };
+const DICTS: Record<Lang, Dict> = { en, it };
 const STORE_KEY = "lang";
 
 const isLang = (s: string | null | undefined): s is Lang => !!s && Object.hasOwn(LANGS, s);
@@ -70,9 +56,9 @@ function remember(l: Lang) {
 
 export const lang: Lang = detect();
 
-/** Writing direction of a language; Arabic reads right to left, and the whole layout mirrors with it. */
-export const dirOf = (l: Lang): "rtl" | "ltr" => (l === "ar" ? "rtl" : "ltr");
-export const dir = dirOf(lang);
+/** Writing direction. No supported language reads right to left today. */
+export const dirOf = (): "rtl" | "ltr" => "ltr";
+export const dir = dirOf();
 
 /** Fills {name} placeholders. */
 export function format(template: string, vars?: Record<string, string | number>) {

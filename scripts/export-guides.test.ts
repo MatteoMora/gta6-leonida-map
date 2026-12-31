@@ -9,7 +9,7 @@ const guide: Guide = {
   title: "Fast <b>run</b> & more",
   author: 'Ann "A" <i>',
   intro: "Intro <script>alert(1)</script>",
-  lang: "pt",
+  lang: "it",
   license: "CC-BY-4.0",
   steps: [{ id: "L13", tip: "Tip <img src=x>" }, { id: "L99" }, { note: "Note <u>here</u>", x: 1, y: 2 }],
 };
@@ -36,7 +36,7 @@ describe("buildGuidePage", () => {
   });
 
   it("marks guide text with its own language", () => {
-    expect(page).toContain('<h1 lang="pt" dir="auto">');
+    expect(page).toContain('<h1 lang="it" dir="auto">');
   });
 
   it("links /l/<id>/ only when the page exists", () => {
@@ -46,13 +46,12 @@ describe("buildGuidePage", () => {
   });
 
   it("uses the language prefix and lists hreflang for every language", () => {
-    const pt = buildGuidePage("fast-run", guide, items, site, pageLang("pt"));
-    expect(pt).toContain(`<link rel="canonical" href="${site}/pt-pt/g/fast-run/">`);
-    expect(pt).toContain("lang=pt&amp;guide=fast-run");
+    const itPage = buildGuidePage("fast-run", guide, items, site, pageLang("it"));
+    expect(itPage).toContain(`<link rel="canonical" href="${site}/it/g/fast-run/">`);
+    expect(itPage).toContain("lang=it&amp;guide=fast-run");
     expect(page).toContain('href="../../?guide=fast-run"');
-    for (const p of Object.values(PREFIX)) expect(pt).toContain(`href="${site}/${p}g/fast-run/"`);
-    expect(pt).toContain('hreflang="x-default"');
-    expect(buildGuidePage("a", guide, items, site, pageLang("ar"))).toContain('dir="rtl"');
+    for (const p of Object.values(PREFIX)) expect(itPage).toContain(`href="${site}/${p}g/fast-run/"`);
+    expect(itPage).toContain('hreflang="x-default"');
   });
 });
 
@@ -74,9 +73,9 @@ describe("buildGuideIndex", () => {
   });
 
   it("shows each guide's author, language name and a localized step count", () => {
-    const html = buildGuideIndex([{ slug: "a", guide }], site, pageLang("fr"));
+    const html = buildGuideIndex([{ slug: "a", guide }], site, pageLang("it"));
     expect(html).toContain("Ann &quot;A&quot; &lt;i&gt;</bdi> · ");
-    expect(html).toContain(`<bdi lang="pt">Português (Portugal)</bdi> · Étapes: 3`);
+    expect(html).toContain(`<bdi lang="it">Italiano</bdi> · Passi: 3`);
     const bare = buildGuideIndex([{ slug: "a", guide: { ...guide, author: "", lang: "nl" } }], site, en);
     expect(bare).toContain(`<span class="muted"><bdi lang="nl">nl</bdi> · Steps: 3</span>`);
   });
