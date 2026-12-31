@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T01:24:21.234Z",
+  "generated": "2026-12-31T13:49:56.353Z",
   "tiles": {
     "day": {
       "url": "https://github.com/MatteoMora/gta6-leonida-map/releases/download/tiles/leonida-day.pmtiles",
@@ -11,12 +11,12 @@
     }
   },
   "files": {
-    "data/categories.json": "c2d3615d17f98ce6",
+    "data/categories.json": "7643e558b940618b",
     "data/districts.json": "087020dd1f64b2c4",
     "data/l10n-it.json": "ca3d163bab055381",
     "data/labels.json": "9e2ee3295d7c901e",
     "data/land.json": "d3dd45d38e220b12",
-    "data/locations.json": "d2c4350fc931bd59",
+    "data/locations.json": "80a41a5c9a65805c",
     "data/not-duplicates.json": "78b2947281aae66d",
     "data/places.json": "70e5565ec7c271d5",
     "data/rails.json": "b6581b5ecf900727",
@@ -24,13 +24,13 @@
     "data/roads.json": "40be19f585e52d21",
     "data/routes.json": "f3176b49ad5719d4",
     "data/surface.json": "a714611448bd6ea8",
-    "mobile/geojson/all.geojson": "27edef6250e14938",
+    "mobile/geojson/all.geojson": "e596b249ea0d2199",
     "mobile/geojson/arcade.geojson": "b6855a0a2800ec2a",
     "mobile/geojson/bank.geojson": "f97514e02211a000",
     "mobile/geojson/basejump.geojson": "9e708d9cf4701931",
     "mobile/geojson/bookswap.geojson": "103257dc2f7cc4e9",
     "mobile/geojson/bottle.geojson": "eeded8db3a227912",
-    "mobile/geojson/bret.geojson": "185b7a67e134709d",
+    "mobile/geojson/bret.geojson": "b8ea45222e6ef140",
     "mobile/geojson/bridge.geojson": "d2fdaec98a36d840",
     "mobile/geojson/building.geojson": "f2c296380d9f0a20",
     "mobile/geojson/card.geojson": "6cc7902080cde176",
@@ -51,6 +51,7 @@
     "mobile/geojson/hunting.geojson": "d580407dc6429b32",
     "mobile/geojson/kittylab.geojson": "37577f76e8a543a5",
     "mobile/geojson/knife.geojson": "544ca2a509621186",
+    "mobile/geojson/legendary-animal.geojson": "ffc368aaa9237025",
     "mobile/geojson/leisure.geojson": "a93b93885d63c936",
     "mobile/geojson/loot.geojson": "18f90f12ac3ebfd3",
     "mobile/geojson/magazine.geojson": "4de788ba8b00b34a",
@@ -80,10 +81,10 @@
     "mobile/geojson/waink.geojson": "8586eaf599fd6684",
     "mobile/geojson/watch.geojson": "74d16cdd8ca9c09f",
     "mobile/geojson/weapon.geojson": "207787ddfbbe7669",
-    "mobile/sprite.json": "92a1c378818f1ab2",
-    "mobile/sprite.png": "9328f077f4dbba8c",
-    "mobile/sprite@2x.json": "bed5fc35275e504f",
-    "mobile/sprite@2x.png": "332fadf72d955b2b",
+    "mobile/sprite.json": "e507b79a5af70405",
+    "mobile/sprite.png": "b705957c45a25c6b",
+    "mobile/sprite@2x.json": "2af273bfc6420175",
+    "mobile/sprite@2x.png": "5103c89e586fd9e2",
     "mobile/style-day.json": "4ac2cf79b9cadcc5",
     "mobile/style-night.json": "9b09e810089a4af6"
   }
