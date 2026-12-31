@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T14:21:59.773Z",
+  "generated": "2026-12-31T14:58:31.214Z",
   "tiles": {
     "day": {
       "url": "https://github.com/MatteoMora/gta6-leonida-map/releases/download/tiles/leonida-day.pmtiles",
@@ -11,12 +11,12 @@
     }
   },
   "files": {
-    "data/categories.json": "7643e558b940618b",
+    "data/categories.json": "0a75304f1a20eef8",
     "data/districts.json": "087020dd1f64b2c4",
     "data/l10n-it.json": "ca3d163bab055381",
     "data/labels.json": "9e2ee3295d7c901e",
     "data/land.json": "d3dd45d38e220b12",
-    "data/locations.json": "3c21d17e602f27be",
+    "data/locations.json": "b89f09b520d6acc9",
     "data/not-duplicates.json": "78b2947281aae66d",
     "data/places.json": "70e5565ec7c271d5",
     "data/rails.json": "b6581b5ecf900727",
@@ -24,7 +24,7 @@
     "data/roads.json": "40be19f585e52d21",
     "data/routes.json": "f3176b49ad5719d4",
     "data/surface.json": "a714611448bd6ea8",
-    "mobile/geojson/all.geojson": "7d6466c61cb0b472",
+    "mobile/geojson/all.geojson": "e5000fe80c59053f",
     "mobile/geojson/arcade.geojson": "b6855a0a2800ec2a",
     "mobile/geojson/bank.geojson": "f97514e02211a000",
     "mobile/geojson/basejump.geojson": "9e708d9cf4701931",
@@ -57,6 +57,7 @@
     "mobile/geojson/magazine.geojson": "4de788ba8b00b34a",
     "mobile/geojson/meditation.geojson": "5561b7f03ab2fb83",
     "mobile/geojson/meteorite.geojson": "6725226e1d6cd341",
+    "mobile/geojson/mission.geojson": "b6534c47c4bdb60f",
     "mobile/geojson/mural.geojson": "62d69425b0c64651",
     "mobile/geojson/nature.geojson": "d5eb17bcc4683aad",
     "mobile/geojson/other.geojson": "bb15373608ea37ee",
@@ -81,10 +82,10 @@
     "mobile/geojson/waink.geojson": "8586eaf599fd6684",
     "mobile/geojson/watch.geojson": "74d16cdd8ca9c09f",
     "mobile/geojson/weapon.geojson": "207787ddfbbe7669",
-    "mobile/sprite.json": "e507b79a5af70405",
-    "mobile/sprite.png": "b705957c45a25c6b",
-    "mobile/sprite@2x.json": "2af273bfc6420175",
-    "mobile/sprite@2x.png": "5103c89e586fd9e2",
+    "mobile/sprite.json": "1b7ae602506f1313",
+    "mobile/sprite.png": "2d82dbace6635cd1",
+    "mobile/sprite@2x.json": "53619bfcc6a8b24f",
+    "mobile/sprite@2x.png": "2ffc6e5f965670a5",
     "mobile/style-day.json": "4ac2cf79b9cadcc5",
     "mobile/style-night.json": "9b09e810089a4af6"
   }

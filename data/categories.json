@@ -355,6 +355,14 @@
       "pinnable": true
     },
     {
+      "key": "mission",
+      "name": "Missions",
+      "colour": "#ff5c8a",
+      "icon": "🎬",
+      "group": "Activities",
+      "pinnable": true
+    },
+    {
       "key": "safe",
       "name": "Safes",
       "colour": "#c9a227",
