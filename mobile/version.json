@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T13:49:56.353Z",
+  "generated": "2026-12-31T14:21:59.773Z",
   "tiles": {
     "day": {
       "url": "https://github.com/MatteoMora/gta6-leonida-map/releases/download/tiles/leonida-day.pmtiles",
@@ -16,7 +16,7 @@
     "data/l10n-it.json": "ca3d163bab055381",
     "data/labels.json": "9e2ee3295d7c901e",
     "data/land.json": "d3dd45d38e220b12",
-    "data/locations.json": "80a41a5c9a65805c",
+    "data/locations.json": "3c21d17e602f27be",
     "data/not-duplicates.json": "78b2947281aae66d",
     "data/places.json": "70e5565ec7c271d5",
     "data/rails.json": "b6581b5ecf900727",
@@ -24,7 +24,7 @@
     "data/roads.json": "40be19f585e52d21",
     "data/routes.json": "f3176b49ad5719d4",
     "data/surface.json": "a714611448bd6ea8",
-    "mobile/geojson/all.geojson": "e596b249ea0d2199",
+    "mobile/geojson/all.geojson": "7d6466c61cb0b472",
     "mobile/geojson/arcade.geojson": "b6855a0a2800ec2a",
     "mobile/geojson/bank.geojson": "f97514e02211a000",
     "mobile/geojson/basejump.geojson": "9e708d9cf4701931",
@@ -51,7 +51,7 @@
     "mobile/geojson/hunting.geojson": "d580407dc6429b32",
     "mobile/geojson/kittylab.geojson": "37577f76e8a543a5",
     "mobile/geojson/knife.geojson": "544ca2a509621186",
-    "mobile/geojson/legendary-animal.geojson": "ffc368aaa9237025",
+    "mobile/geojson/legendary-animal.geojson": "838987651df42625",
     "mobile/geojson/leisure.geojson": "a93b93885d63c936",
     "mobile/geojson/loot.geojson": "18f90f12ac3ebfd3",
     "mobile/geojson/magazine.geojson": "4de788ba8b00b34a",
