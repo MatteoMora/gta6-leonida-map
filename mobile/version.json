@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31T00:09:31.116Z",
+  "generated": "2026-12-31T01:24:21.234Z",
   "tiles": {
     "day": {
       "url": "https://github.com/MatteoMora/gta6-leonida-map/releases/download/tiles/leonida-day.pmtiles",
@@ -13,14 +13,7 @@
   "files": {
     "data/categories.json": "c2d3615d17f98ce6",
     "data/districts.json": "087020dd1f64b2c4",
-    "data/l10n-ar.json": "b7b2fd2dbe4b073a",
-    "data/l10n-de.json": "67955399048bd916",
-    "data/l10n-es.json": "a17b8eecb0e20a5d",
-    "data/l10n-fr.json": "97d44822749bf267",
-    "data/l10n-pl.json": "4eeb47e306886d28",
-    "data/l10n-pt-BR.json": "b98763c97604f14e",
-    "data/l10n-pt.json": "33f7a75bc015aa15",
-    "data/l10n-ru.json": "37a33e5cbfe5be80",
+    "data/l10n-it.json": "ca3d163bab055381",
     "data/labels.json": "9e2ee3295d7c901e",
     "data/land.json": "d3dd45d38e220b12",
     "data/locations.json": "d2c4350fc931bd59",

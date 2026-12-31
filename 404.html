@@ -11,7 +11,7 @@ a.cta{display:inline-block;margin-top:12px;padding:12px 20px;border-radius:999px
 </style>
 <script>
 const m = location.pathname.match(new RegExp("/(?:([a-z]{2}(?:-[a-z]{2})?)/)?l/([A-Za-z0-9-]+)/?$"));
-const langs = {"ru":"ru","fr":"fr","de":"de","es":"es","pt-pt":"pt","pt-br":"pt-BR","pl":"pl","ar":"ar"};
+const langs = {"it":"it"};
 if (m) location.replace("https://matteomora.github.io/gta6-leonida-map/?" + (langs[m[1]] ? "lang=" + langs[m[1]] + "&" : "") + "id=" + m[2]);
 </script>
 <main>
