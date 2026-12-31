@@ -33,6 +33,7 @@ export const PINS: Record<string, [body: string, glyph: string, glyphColour: str
   "car-meet": ["#7209b7", "car-front", "#ffffff"],
   "waink-noflusher": ["#7ae582", "toilet", INK],
   "legendary-animal": ["#c9a227", "paw-print", INK],
+  mission: ["#ff5c8a", "clapperboard", "#ffffff"],
 };
 
 // 56 x 64: rounded body from (3,3) to (53,51), tail tip at (28,61).
